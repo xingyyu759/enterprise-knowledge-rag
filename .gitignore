@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+
+# Virtual environment
+.venv/
+venv/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Local data
+data/raw/
+data/chroma/
+*.sqlite3
+
+# IDE
+.vscode/
+
+# Docker / local volumes
+mysql_data/
+
+# OS
+.DS_Store
+Thumbs.db
